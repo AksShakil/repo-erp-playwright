@@ -1,0 +1,27 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Generated test-run data (append-only logs written by utils/saveClient|saveSale|saveSupplier).
+# Keep the folder and any curated static fixtures, but never track runtime output.
+data/clientData.json
+data/saleData.json
+data/supplierData.json
+data/salesmanData.json
+
+# Personal Claude Code settings — machine-specific, never shared
+.claude/settings.local.json
+
+# TypeScript build info
+*.tsbuildinfo
+data/buyerData.json
